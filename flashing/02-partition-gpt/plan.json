@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "adb_serial": "23e4fe6c",
+    "hardware_serial": "23e4fe6c",
+    "model": "PDEM30",
+    "device": "OP4A7A",
+    "kernel": "4.19.157-perf+",
+    "machine": "aarch64",
+    "twrp": "3.7.1_12-Color597-V2.0",
+    "raw": "/dev/block/sda11",
+    "disk": "/dev/block/sda",
+    "index": 11,
+    "sector": 4096,
+    "total_bytes": 248688672768
+  },
+  "filesystem": {
+    "blocks": 58097139,
+    "available_blocks": 35196607,
+    "partition_bytes": 237965881344,
+    "mapped": "/dev/block/sda11"
+  },
+  "layout": {
+    "userdata_index": 11,
+    "unixnu_index": 12,
+    "userdata_start": 2617864,
+    "userdata_end": 52326143,
+    "unixnu_start": 52326144,
+    "unixnu_end": 60714751,
+    "old_userdata_bytes": 237965881344,
+    "new_userdata_bytes": 203605114880,
+    "unixnu_bytes": 34359738368,
+    "tail_gap_bytes": 1028096
+  },
+  "remote": "/tmp/unixnu-dual-344d849b12354cca8d00d3a511e1d297",
+  "expected_blocks": 49708019,
+  "limit_blocks": 49708280
+}

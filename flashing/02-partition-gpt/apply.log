@@ -1,0 +1,9 @@
+f2fs-shrink: OK
+gpt-backup.after: OK
+gpt-backup.before: OK
+gpt-primary.after: OK
+gpt-primary.before: OK
+plan.env: OK
+plan.json: OK
+twrp.sh: OK
+Shrinking F2FS. Keep power connected; do not use the recovery UI.
